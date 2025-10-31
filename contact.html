@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – SecureShield</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- load local JS correctly; use defer so it runs after parsing -->
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="sidebar">
+      <div class="logo">SecureShield</div>
+      <div class="i-home">
+        <a href="index.html">Home</a>
+      </div>
+      <div class="i-contact">
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header active">
+          Services <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="accordion-content">
+          <a href="home.html"> Home-owners Insurance </a>
+          <a href="life.html"> Life Insurance </a>
+          <a href="health.html"> Health Insurance </a>
+          <a href="auto.html"> Auto Insurance </a>
+        </div>
+      </div>
+      <div class="i-privacy">
+        <a href="privacy.html"> Privacy Policy </a>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+    <div class="main-content">
+      <section class="section">
+        
+        <!-- Contact / Quote Request Form -->
+<form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form" novalidate>
+  <h2>Request a Quote</h2>
+  <p class="form-intro">
+    Please fill out the form below and one of our licensed agents will contact you soon.
+  </p>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="name">Full Name <span>*</span></label>
+      <input type="text" id="name" name="name" required placeholder="John Doe" />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email <span>*</span></label>
+      <input type="email" id="email" name="email" required placeholder="john@example.com" />
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" />
+    </div>
+
+    <div class="form-group">
+      <label for="zip">ZIP Code</label>
+      <input type="text" id="zip" name="zip" maxlength="10" placeholder="12345" />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="coverage">Interested In</label>
+    <div class="checkbox-grid">
+      <label><input type="checkbox" name="coverage" value="Auto" /> Auto</label>
+      <label><input type="checkbox" name="coverage" value="Homeowners" /> Homeowners</label>
+      <label><input type="checkbox" name="coverage" value="Life" /> Life</label>
+      <label><input type="checkbox" name="coverage" value="Health" /> Health</label>
+      <label><input type="checkbox" name="coverage" value="Business" /> Business</label>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="message">Additional Details</label>
+    <textarea id="message" name="message" rows="10" placeholder="Tell us more about your insurance needs..."></textarea>
+  </div>
+
+  <div class="form-submit">
+    <button type="submit" class="btn">Submit Request</button>
+  </div>
+</form>
+
+      </section>
+    </div>
+
+    <footer class="footer">
+        <div class="social-icons">
+          <div class="social-link">
+            <a
+              href="https://www.facebook.com/SecureShield"
+              target="_blank"
+              rel="noopener"
+              title="SecureShield on Facebook"
+              aria-label="SecureShield on Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+          <div class="social-link">
+            <a
+              href="https://www.instagram.com/SecureShield"
+              target="_blank"
+              rel="noopener"
+              title="SecureShield on Instagram"
+              aria-label="SecureShield on Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <div class="social-link">
+            <a
+              href="https://www.linkedin.com/company/SecureShield"
+              target="_blank"
+              rel="noopener"
+              title="SecureShield on LinkedIn"
+              aria-label="SecureShield on LinkedIn"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+          <div class="social-link">
+            <a
+              href="https://www.x.com/company/SecureShield"
+              target="_blank"
+              rel="noopener"
+              title="SecureShield on X"
+              aria-label="SecureShield on X"
+            >
+              <i class="fab fa-x"></i>
+            </a>
+          </div>
+        </div>
+        <p>© 2025 SecureShield Insurance. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
